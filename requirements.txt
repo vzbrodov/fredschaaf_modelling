@@ -1,0 +1,8 @@
+assist==1.2.3
+rebound==4.6.0
+astropy
+numpy
+pandas
+scipy
+matplotlib
+jupyterlab
