@@ -10,6 +10,8 @@
  74 транзитов. Далее проверяем восстановление периода с ошибками Gaia для семи  
    
  отношений альбедо спутника к альбедо главного тела.  
+
+ 
 **Как поменять орбиту**  
 В первой ячейке eccentricity задаёт эксцентриситет, а injected_period_h  
    
@@ -22,7 +24,7 @@
    
  в разделе «Разное альбедо при той же орбите» задаёт тестируемые отношения.  
    
-Модели в DAMIT  
+**Модели в DAMIT  **
 [https://damit.cuni.cz/projects/damit/asteroid_models/view/19759](https://damit.cuni.cz/projects/damit/asteroid_models/view/19759 "https://damit.cuni.cz/projects/damit/asteroid_models/view/19759")  
 [https://damit.cuni.cz/projects/damit/asteroid_models/view/19758](https://damit.cuni.cz/projects/damit/asteroid_models/view/19758 "https://damit.cuni.cz/projects/damit/asteroid_models/view/19758")  
    
